@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{4A0B97E4-2D46-4F1D-ABEA-B0483C37DCEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A0B97E4-2D46-4F1D-ABEA-B0483C37DCEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A0B97E4-2D46-4F1D-ABEA-B0483C37DCEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A0B97E4-2D46-4F1D-ABEA-B0483C37DCEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A0B97E4-2D46-4F1D-ABEA-B0483C37DCEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
